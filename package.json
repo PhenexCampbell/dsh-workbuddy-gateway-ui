@@ -1,6 +1,6 @@
 {
   "name": "dsh-workbuddy-gateway-ui",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "WorkBuddy 网关的 Key 管理界面：增删改、限额、时段、模型白名单",
   "displayName": "WorkBuddy 网关",
