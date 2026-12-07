@@ -1,0 +1,40 @@
+{
+  "name": "dsh-workbuddy-gateway-ui",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "WorkBuddy 网关的 Key 管理界面：增删改、限额、时段、模型白名单",
+  "displayName": "WorkBuddy 网关",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "workbuddy",
+    "gateway",
+    "api-key"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.1-rc.1 <5.0.0",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.1.7-rc.1 <0.3.0-0"
+  },
+  "license": "MIT"
+}
