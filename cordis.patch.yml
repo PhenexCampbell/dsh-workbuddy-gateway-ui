@@ -1,0 +1,5 @@
+# WorkBuddy 网关管理界面 —— 单行注册。
+# entry id 固定为 workbuddy-gateway-ui：客户端卡片的 settings 作用域按这个 id 匹配。
+- insert:
+    - id: workbuddy-gateway-ui
+      name: dsh-workbuddy-gateway-ui
